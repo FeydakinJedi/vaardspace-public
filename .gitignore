@@ -1,0 +1,12 @@
+dist/
+.astro/
+node_modules/
+.wrangler/
+.env
+.env.*
+.DS_Store
+npm-debug.log*
+# Obsidian vault used as conversion input (never commit raw vaults)
+vault/
+conversion-report.md
+conversion-map.json

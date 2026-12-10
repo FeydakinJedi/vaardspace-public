@@ -1,0 +1,26 @@
+# Sveltia CMS configuration for the PUBLIC wiki.
+# TEMPLATE: set the repo owner (setup.sh does this) and base_url (your sveltia-cms-auth Worker URL), and site_url.
+backend:
+  name: github
+  repo: FeydakinJedi/ttrpgwiki-public
+  branch: main
+  base_url: https://CHANGE-ME.workers.dev
+
+site_url: https://wiki.example.com
+publish_mode: editorial_workflow   # each edit opens a PR, which gets a Cloudflare preview URL
+media_folder: public/img
+public_folder: /img
+
+collections:
+  - name: pages
+    label: Wiki pages
+    folder: src/content/docs
+    extension: md
+    format: frontmatter
+    create: true
+    nested:
+      depth: 6
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: description, label: Description, widget: string, required: false }
+      - { name: body, label: Body, widget: markdown }

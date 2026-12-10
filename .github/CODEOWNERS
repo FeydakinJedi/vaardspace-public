@@ -1,0 +1,8 @@
+# Everything needs GM review by default (site code, config, build, CMS, workflows).
+*                      @FeydakinJedi
+
+# Content paths that players and GMs may both change without GM review.
+# (A pattern with no owner is unowned; the last matching line wins.)
+/src/content/docs/
+/public/img/
+/public/maps/

@@ -1,0 +1,10 @@
+{
+	// Public site. Deployed by Cloudflare Workers Builds: build `npm run build`, deploy `npx wrangler deploy`.
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "ttrpgwiki-public", // TEMPLATE: rename per project
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "./dist",
+		"not_found_handling": "404-page"
+	}
+}
