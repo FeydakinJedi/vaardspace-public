@@ -4,7 +4,7 @@ import starlight from '@astrojs/starlight';
 
 // TEMPLATE: set `site` to your custom domain, and `title` to your wiki's name.
 export default defineConfig({
-	site: 'https://vaardspace-wiki.akashic-records.space',
+	site: 'https://vw.akashic-records.space',
 	integrations: [
 		starlight({
 			title: 'Vaardspace Wiki',
