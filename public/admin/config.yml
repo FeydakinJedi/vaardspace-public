@@ -2,7 +2,7 @@
 # TEMPLATE: set the repo owner (setup.sh does this) and base_url (your sveltia-cms-auth Worker URL), and site_url.
 backend:
   name: github
-  repo: FeydakinJedi/ttrpgwiki-public
+  repo: FeydakinJedi/vaardspace-public
   branch: main
   base_url: https://CHANGE-ME.workers.dev
 

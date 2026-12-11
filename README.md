@@ -1,7 +1,7 @@
-# ttrpgwiki-public (template)
+# vaardspace-public (template)
 
 Public TTRPG wiki: Astro Starlight + Sveltia CMS, deployed to Cloudflare Workers (static assets).
-Holds everything players and GMs may see. **Never commit GM secrets here**; they belong in the private `ttrpgwiki-gm` repo.
+Holds everything players and GMs may see. **Never commit GM secrets here**; they belong in the private `vaardspace-gm` repo.
 
 ## Layout
 | Path | Purpose |
