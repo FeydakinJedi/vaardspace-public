@@ -4,7 +4,7 @@ backend:
   name: github
   repo: FeydakinJedi/vaardspace-public
   branch: main
-  base_url: https://CHANGE-ME.workers.dev
+  base_url: # https://CHANGE-ME.workers.dev
 
 site_url: https://wiki.example.com
 publish_mode: editorial_workflow   # each edit opens a PR, which gets a Cloudflare preview URL
