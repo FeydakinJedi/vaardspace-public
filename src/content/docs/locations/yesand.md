@@ -9,4 +9,6 @@ DangusWorld lies outside the territories of all major factions. No colonies are 
 
 Little is known about the greatwyrm that rules DangusWorld. It calls itself The Great Serpent, which is one of the most common draconic pseudonyms, and most dragons think it's a lazy and uncreative name. Nonetheless, the greatwyrm is one of the most powerful dragons known in the Greater Sphere.
 
-The Great Serpent supposedly has seven legs. It is invisible and repels all ships that attempt to enter the sphere. It is huge, wrapping its inestimable length around the entire sphere several times over. Crews of ships approaching it's sphere report telepathically hearing it's overwhelming voice before their craft are flung away like leaves.
+The Great Serpent supposedly has seven legs. It is typically invisible and repels all ships that attempt to enter the sphere. It is huge, allegedly wrapping its inestimable length around the entire sphere. Crews of ships approaching it's sphere report telepathically hearing it's overwhelming voice before their craft are flung away like leaves.
+
+Some rumors and lore among dragon-kin state that The Great Serpent has red and orange scales, piercing eyes of blue fire, and a golden mane running down the length of its back.
